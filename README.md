@@ -1,13 +1,52 @@
-# React + Vite
+#  Movie Finder App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek and modern React-based movie search application that allows users to discover and search for movies using **The Movie Database (TMDb) API**.  
+Built with **React**, **Tailwind CSS**, and **Appwrite** for search tracking.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) us[index.html](index.html)es [SWC](https://swc.rs/) for Fast Refresh
+##  Features
+-  **Search Movies** — Find movies by title using TMDb's search API.
+-  **Popular Movies** — View trending and most popular movies by default.
+-  **Debounced Search** — Prevents excessive API calls by waiting for typing to finish.
+-  **Beautiful UI** — Styled with Tailwind CSS and custom theming.
+-  **Search Count Tracking** — Uses Appwrite to update search statistics.
+-  **Responsive Design** — Works on all devices.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-[index.html](index.html)
+##  Tech Stack
+- **Frontend**: React + Vite
+- **Styling**: Tailwind CSS
+- **API**: The Movie Database (TMDb)
+- **Search Tracking**: Appwrite
+- **Utilities**: `react-use` for debouncing
+
+---
+
+##  Installation
+
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/yourusername/movie-finder.git
+   cd movie-finder
+
+2. **Install Dependencies** 
+
+   -npm install
+
+
+3. **Create .env File**
+   -In the project root, add:
+
+    VITE_TMDB_API=YOUR_TMDB_BEARER_TOKEN
+
+
+4. **Run the App**
+
+   -npm run dev
+
+
+5. **Open in browser:**
+
+   http://localhost:5173
